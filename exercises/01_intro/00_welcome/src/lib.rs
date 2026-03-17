@@ -16,15 +16,15 @@
 // If you get stuck for more than 10 minutes on an exercise, grab a trainer! We're here to help!
 // You can also find solutions to all exercises in the `solutions` git branch.
 fn greeting() -> &'static str {
-    // TODO: fix me 👇
-    "I'm ready to __!"
+    //a
+    "I'm ready to learn Rust!"
 }
 
 // Your solutions will be automatically verified by a set of tests.
 // You can run these tests directly by invoking the `cargo test` command in your terminal,
 // from the root of this exercise's directory. That's what the `wr` command does for you
 // under the hood.
-//
+//qz
 // Rust lets you write tests alongside your code.
 // The `#[cfg(test)]` attribute tells the compiler to only compile the code below when
 // running tests (i.e. when you run `cargo test`).

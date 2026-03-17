@@ -9,6 +9,30 @@
 // `factorial(2)` to return `2`, and so on.
 //
 // Use only what you learned! No loops yet, so you'll have to use recursion!
+// fn check(n: u32, mult: u32) -> u32 {
+//     //output: factorial of number
+//     let minusone: u32 = n-1;
+//     if minusone <= 1 {
+//         return minusone
+//     } else {
+
+//     };
+// }
+
+
+fn factorial(n: u32) -> u32 {
+    //output: factorial of number
+    // let newnum: u32 = (n!);
+    if n <= 1{
+        return 1;
+    } else {
+        let newnum: u32 = n * factorial(n-1);
+        return newnum;
+    }
+    
+}
+
+
 
 #[cfg(test)]
 mod tests {
